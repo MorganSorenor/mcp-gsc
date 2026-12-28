@@ -624,3 +624,18 @@ Breaking:
 ### [0.1.0] — March 2025
 - 19 tools covering property management, search analytics, URL inspection, and sitemap management
 - OAuth and service account authentication
+
+
+## FAQ
+
+**Q: Is mcp-gsc free for commercial use?**
+A: Yes! mcp-gsc is licensed under the MIT License — do whatever you want.
+
+**Q: Which Java versions are supported?**
+A: Java 17 (LTS) and Java 21 (LTS). Older versions are not supported.
+
+**Q: Can I use mcp-gsc with PostgreSQL instead of MySQL?**
+A: Absolutely. mcp-gsc uses Spring Data JPA — any Hibernate-supported DB works.
+
+**Q: Where do I ask more questions?**
+A: Open a GitHub Issue or join our [Discord](https://discord.gg/mcp-gsc).
