@@ -639,3 +639,14 @@ A: Absolutely. mcp-gsc uses Spring Data JPA — any Hibernate-supported DB works
 
 **Q: Where do I ask more questions?**
 A: Open a GitHub Issue or join our [Discord](https://discord.gg/mcp-gsc).
+
+
+## ⚠️ Disclaimer
+This repo is for technical research only.
+Users must obey local laws and website terms of service.
+Illegal usage is prohibited. All liabilities belong to users.
+## 📌 Feedback
+Report bugs via https://github.com/MorganSorenor/mcp-gsc/issues
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
